@@ -1,1 +1,1 @@
-Welcome to the kpop-master wiki!
+K-pop master프로젝트의 버젼을 기록하는 위키페이지입니다.
