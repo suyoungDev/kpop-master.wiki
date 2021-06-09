@@ -1,2 +1,1 @@
-side project 2021
-[Link](https://kpopmaster.herokuapp.com/)
+[side project 2021](https://kpopmaster.herokuapp.com/)
