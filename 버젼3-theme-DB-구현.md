@@ -5,13 +5,15 @@
 ```js
 {
   themeTitle: '커스텀 타이틀 01',
-  playlist:[{
-    trackName: 'on the ground',
-    artistName: '로제',
-    videoId: 'vxFQEwPjrZg', 
-  },{
+  playlist:[
+    {
+      trackName: 'on the ground',
+      artistName: '로제',
+      videoId: 'vxFQEwPjrZg', 
+    },{
     // 다른 트랙..
-  }]
+    }
+  ]
 }
 ```
 
@@ -29,7 +31,12 @@
   }],
 }
 ```
+
 ### 서버에서
-- playlist에 있는 애들은 다 `for...loop`로 `url`로 저장
-- 생성하고 저장한 `url` 들을 `theme스키마`의 playlist에 바인딩하기
-- 이후 그 생성한 `custom theme`을 db에 저장
+- playlist의 노래들은 다 반복문을 이용하여 `url`로 따로 저장하기
+- 생성한 `url` 들을 `theme schema`의 playlist에 바인딩하기
+- `custom theme`을 DB에 저장
+
+#### 노래 하나하나를 따로 Url로 저장하는 이유
+- 각 노래마다 얼마나 맞췄고 얼마나 재생되었는지 바인딩해서 통계내고 그래프로 그리기 위해 (아주 먼 미래에...버젼4에서..)
+- 그러기위해선 얼마나 맞췄는지 카운팅하는 DB 설계가 필요
